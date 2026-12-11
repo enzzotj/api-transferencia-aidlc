@@ -1,0 +1,20 @@
+{
+  "stage": "nfr-design",
+  "unit": "u1-transfer-api",
+  "upstream_ids": ["PERF-1", "SEC-1", "SEC-2", "SEC-3", "SEC-4", "REL-1", "REL-2", "REL-3", "SCALE-1", "SCALE-2", "OBS-1", "OBS-2"],
+  "coverage": [
+    { "id": "PERF-1",   "status": "OK", "target": "performance-design.md" },
+    { "id": "SEC-1",    "status": "OK", "target": "security-design.md" },
+    { "id": "SEC-2",    "status": "OK", "target": "security-design.md" },
+    { "id": "SEC-3",    "status": "OK", "target": "security-design.md" },
+    { "id": "SEC-4",    "status": "OK", "target": "security-design.md" },
+    { "id": "REL-1",    "status": "OK", "target": "reliability-design.md" },
+    { "id": "REL-2",    "status": "OK", "target": "reliability-design.md" },
+    { "id": "REL-3",    "status": "OK", "target": "reliability-design.md" },
+    { "id": "SCALE-1",  "status": "OK", "target": "scalability-design.md" },
+    { "id": "SCALE-2",  "status": "OK", "target": "scalability-design.md" },
+    { "id": "OBS-1",    "status": "OK", "target": "observability-design.md" },
+    { "id": "OBS-2",    "status": "OK", "target": "observability-design.md" }
+  ],
+  "reverse": []
+}

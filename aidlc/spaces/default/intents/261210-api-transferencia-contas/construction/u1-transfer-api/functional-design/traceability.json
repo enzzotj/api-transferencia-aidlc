@@ -1,0 +1,20 @@
+{
+  "stage": "functional-design",
+  "unit": "u1-transfer-api",
+  "upstream_ids": ["AC1.1.1","AC1.1.2","AC1.2.1","AC1.3.1","AC1.4.1","AC1.4.2","AC1.5.1","AC1.5.2","AC1.5.3","AC1.5.4"],
+  "coverage": [
+    { "id": "AC1.1.1", "status": "OK", "target": "BR5.1" },
+    { "id": "AC1.1.2", "status": "OK", "target": "BR5.1" },
+    { "id": "AC1.2.1", "status": "OK", "target": "BR4.1" },
+    { "id": "AC1.3.1", "status": "OK", "target": "BR2.1" },
+    { "id": "AC1.4.1", "status": "OK", "target": "BR3.1" },
+    { "id": "AC1.4.2", "status": "OK", "target": "BR3.2" },
+    { "id": "AC1.5.1", "status": "OK", "target": "BR1.1" },
+    { "id": "AC1.5.2", "status": "OK", "target": "BR1.1" },
+    { "id": "AC1.5.3", "status": "OK", "target": "BR1.2" },
+    { "id": "AC1.5.4", "status": "OK", "target": "BR1.2" }
+  ],
+  "reverse": [
+    { "id": "BR6.1", "status": "N/A", "target": "policy rule derived from stories.md validation order — no direct AC maps to ordering itself" }
+  ]
+}

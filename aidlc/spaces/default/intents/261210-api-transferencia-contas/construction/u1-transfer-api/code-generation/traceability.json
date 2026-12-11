@@ -1,0 +1,26 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-transfer-api",
+  "upstream_ids": ["AC1.1.1","AC1.1.2","AC1.2.1","AC1.3.1","AC1.4.1","AC1.4.2","AC1.5.1","AC1.5.2","AC1.5.3","AC1.5.4","BR1.1","BR1.2","BR2.1","BR3.1","BR3.2","BR4.1","BR5.1","BR6.1"],
+  "coverage": [
+    { "id": "AC1.1.1", "status": "OK", "target": "main.go" },
+    { "id": "AC1.1.2", "status": "OK", "target": "main.go" },
+    { "id": "AC1.2.1", "status": "OK", "target": "main.go" },
+    { "id": "AC1.3.1", "status": "OK", "target": "main.go" },
+    { "id": "AC1.4.1", "status": "OK", "target": "main.go" },
+    { "id": "AC1.4.2", "status": "OK", "target": "main.go" },
+    { "id": "AC1.5.1", "status": "OK", "target": "main.go" },
+    { "id": "AC1.5.2", "status": "OK", "target": "main.go" },
+    { "id": "AC1.5.3", "status": "OK", "target": "main.go" },
+    { "id": "AC1.5.4", "status": "OK", "target": "main.go" },
+    { "id": "BR1.1",   "status": "OK", "target": "main.go" },
+    { "id": "BR1.2",   "status": "OK", "target": "main.go" },
+    { "id": "BR2.1",   "status": "OK", "target": "main.go" },
+    { "id": "BR3.1",   "status": "OK", "target": "main.go" },
+    { "id": "BR3.2",   "status": "OK", "target": "main.go" },
+    { "id": "BR4.1",   "status": "OK", "target": "main.go" },
+    { "id": "BR5.1",   "status": "OK", "target": "main.go" },
+    { "id": "BR6.1",   "status": "OK", "target": "main.go" }
+  ],
+  "reverse": []
+}

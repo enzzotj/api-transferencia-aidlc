@@ -1,0 +1,25 @@
+{
+  "stage": "nfr-requirements",
+  "unit": "u1-transfer-api",
+  "upstream_ids": ["NFR1", "NFR2", "NFR3", "NFR4"],
+  "coverage": [
+    { "id": "NFR1", "status": "OK", "target": "PERF-1" },
+    { "id": "NFR2", "status": "OK", "target": "REL-3" },
+    { "id": "NFR3", "status": "OK", "target": "tech-stack-decisions.md" },
+    { "id": "NFR4", "status": "OK", "target": "tech-stack-decisions.md" }
+  ],
+  "reverse": [
+    { "id": "PERF-1",   "status": "N/A", "target": "derived from NFR1" },
+    { "id": "SEC-1",    "status": "N/A", "target": "derived from security scope" },
+    { "id": "SEC-2",    "status": "N/A", "target": "derived from security scope" },
+    { "id": "SEC-3",    "status": "N/A", "target": "derived from security scope" },
+    { "id": "SEC-4",    "status": "N/A", "target": "derived from security scope" },
+    { "id": "REL-1",    "status": "N/A", "target": "derived from NFR2" },
+    { "id": "REL-2",    "status": "N/A", "target": "derived from NFR2" },
+    { "id": "REL-3",    "status": "N/A", "target": "derived from NFR2" },
+    { "id": "SCALE-1",  "status": "N/A", "target": "derived from NFR2 scope" },
+    { "id": "SCALE-2",  "status": "N/A", "target": "derived from scope constraints" },
+    { "id": "OBS-1",    "status": "N/A", "target": "derived from observability scope" },
+    { "id": "OBS-2",    "status": "N/A", "target": "derived from observability scope" }
+  ]
+}

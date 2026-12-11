@@ -1,0 +1,13 @@
+{
+  "stage": "infrastructure-design",
+  "unit": "u1-transfer-api",
+  "upstream_ids": ["NFR3", "NFR4", "PERF-1", "OBS-1", "OBS-2"],
+  "coverage": [
+    { "id": "NFR3",   "status": "OK", "target": "cicd-pipeline.md" },
+    { "id": "NFR4",   "status": "OK", "target": "cicd-pipeline.md" },
+    { "id": "PERF-1", "status": "OK", "target": "infrastructure-specification.md" },
+    { "id": "OBS-1",  "status": "OK", "target": "monitoring-design.md" },
+    { "id": "OBS-2",  "status": "OK", "target": "monitoring-design.md" }
+  ],
+  "reverse": []
+}

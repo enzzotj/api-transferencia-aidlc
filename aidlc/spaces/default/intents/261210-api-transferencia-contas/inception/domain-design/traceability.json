@@ -1,0 +1,23 @@
+{
+  "stage": "domain-design",
+  "upstream_ids": ["FR1.1", "FR1.2", "FR2.1", "FR3.1", "FR4.1", "FR4.2", "FR5.1", "FR5.2", "NFR2"],
+  "ids": [
+    { "id": "CMP-TransferHandler",   "kind": "component" },
+    { "id": "CMP-TransferService",   "kind": "component" },
+    { "id": "CMP-AccountRepository", "kind": "component" },
+    { "id": "CMP-TransferRecord",    "kind": "component" },
+    { "id": "ADR-001", "kind": "decision" },
+    { "id": "ADR-002", "kind": "decision" }
+  ],
+  "coverage": [
+    { "id": "FR1.1",  "status": "OK",       "target": "CMP-TransferHandler" },
+    { "id": "FR1.2",  "status": "OK",       "target": "CMP-TransferService" },
+    { "id": "FR2.1",  "status": "OK",       "target": "CMP-TransferService" },
+    { "id": "FR3.1",  "status": "OK",       "target": "CMP-TransferHandler" },
+    { "id": "FR4.1",  "status": "OK",       "target": "CMP-AccountRepository" },
+    { "id": "FR4.2",  "status": "OK",       "target": "CMP-AccountRepository" },
+    { "id": "FR5.1",  "status": "OK",       "target": "CMP-TransferHandler" },
+    { "id": "FR5.2",  "status": "OK",       "target": "CMP-TransferHandler" },
+    { "id": "NFR2",   "status": "OK",       "target": "CMP-TransferService" }
+  ]
+}
